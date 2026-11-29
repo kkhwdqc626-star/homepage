@@ -2,7 +2,7 @@
  * Chrisna Lungala - Personal Website
  * Apple-inspired interactions (performance-optimized)
  */
-
+ 
 // #region agent log
 window.addEventListener('load', () => {
   const perf = performance.getEntriesByType('navigation')[0];
@@ -18,7 +18,7 @@ window.addEventListener('load', () => {
   }).observe({type:'largest-contentful-paint',buffered:true});
 });
 // #endregion
-
+ 
 function debounce(fn, ms) {
   let t;
   return function (...args) {
@@ -26,10 +26,10 @@ function debounce(fn, ms) {
     t = setTimeout(() => fn.apply(this, args), ms);
   };
 }
-
+ 
 /** Set after DOM ready; syncs spotlight bottom padding to active description height. */
 let scheduleSpotlightGapSync = () => {};
-
+ 
 const TRANSLATIONS = {
   en: {
     skipLink: 'Skip to Content',
@@ -85,7 +85,7 @@ const TRANSLATIONS = {
     galleryAlt4: 'Catalyst Institute — Funkhaus Berlin campus',
     galleryAlt5: 'Chrisna Lungala — panel speaker at industry event',
     gallerySpotDesc0:
-      "I\u2019m a composer based in Munich, and I write music for films and other visual media. I\u2019m self-taught, and I received the German Film Music Award for Young Talent in 2023, which meant a lot to me early on.\n\nOver the years I\u2019ve had the chance to work on projects that were recognised at the Student Academy Awards\u00ae and Cannes, and I\u2019ve done freelance work for studios like Hans Zimmer\u2019s Bleeding Fingers Music, 2WEI and Invisible Arts.\n\nI believe music can be simple and complex at the same time. For me, the most important part of the process is understanding what the story is all about and how I can contribute to the narrative. That allows me to find a unique sound that supports it. Whether it\u2019s a quiet documentary, a drama or something more experimental, I want the music to feel like it belongs to the story.",
+      "I\u2019m a composer based in Munich, and I write music for films and other visual media. I\u2019m self-taught, and I received the German Film Music Award for Young Talent in 2023, which meant a lot to me early on.\n\nOver the years I\u2019ve had the chance to work on projects that were recognised at the International EMMY Awards, Student Academy Awards\u00ae, the YUGO BAFTA Student Awards and Cannes, and I\u2019ve done freelance work for studios such as Bleeding Fingers Music, 2WEI and Invisible Arts.\n\nI believe music can be simple and complex at the same time. For me, the most important part of the process is understanding what the story is all about and how I can contribute to the narrative. That allows me to find a unique sound that supports it. Whether it\u2019s a quiet documentary, a drama or something more experimental, I want the music to feel like it belongs to the story.",
     gallerySpotDesc1:
       "Berlin film students Julius and Moritz spent over three years creating their animated film BUTTY, hoping it'd launch their careers. Their dreams were dashed when a film festival rejected their submission, citing disqualification. The film was already available online and credited to a U.S. filmmaker, forcing the students to withdraw.\n\nFurther investigation revealed that the American student Samuel Felinton stole their film, altered the title and credits, and gained recognition at festivals and on U.S. television. Hailed as a potential \"Walt Disney of the 21st century,\" his fraudulent rise leaves the students fighting for credit and questions his willingness to maintain his stolen spotlight.",
     gallerySpotDesc2:
@@ -107,7 +107,7 @@ const TRANSLATIONS = {
     catVRGame: 'VR Game',
     catAdCampaign: 'Ad Campaign',
     awardGermanFilmmusicYoungTalent: 'German Filmmusic Award Winner - Young Talent (2023)',
-    awardGrimme: 'International EMMY® Nominee',
+    awardGrimme: 'International EMMY® Winner',
     awardStudentOscarWinner: 'Student Academy Award® Winner (2023)',
     awardStudentOscarNominee: 'Student Academy Award® Nominee',
     awardFreelanceComposer: 'Freelance Composer',
@@ -203,7 +203,7 @@ const TRANSLATIONS = {
     galleryAlt4: 'Catalyst Institute — Funkhaus Berlin Campus',
     galleryAlt5: 'Chrisna Lungala — Panelsprecher bei Branchenveranstaltung',
     gallerySpotDesc0:
-      'Ich bin Komponist und lebe in M\u00fcnchen, wo ich Musik f\u00fcr Filme und andere visuelle Medien schreibe. Ich bin Autodidakt und habe den Deutschen Filmmusikpreis f\u00fcr Nachwuchs erhalten, was mir gerade am Anfang viel bedeutet hat.\n\nIm Laufe der Jahre durfte ich an Projekten mitwirken, die bei den Student Academy Awards\u00ae und in Cannes anerkannt wurden, und ich habe als Freelancer f\u00fcr Studios wie Hans Zimmers Bleeding Fingers Music, 2WEI und Invisible Arts gearbeitet.\n\nIch glaube, dass Musik gleichzeitig einfach und komplex sein kann. F\u00fcr mich ist das Wichtigste, zu verstehen, was RegisseurInnen mit ihren Geschichten aussagen wollen. Das erm\u00f6glicht es mir, einen eigenen Klang zu finden, der diese Vision tr\u00e4gt. Ob ruhiger Dokumentarfilm, Drama oder etwas Experimentelleres \u2013 die Musik soll sich anf\u00fchlen, als geh\u00f6re sie zur Geschichte.',
+      'Ich bin Komponist und lebe in M\u00fcnchen, wo ich Musik f\u00fcr Filme und andere visuelle Medien schreibe. Ich bin Autodidakt und habe den Deutschen Filmmusikpreis f\u00fcr Nachwuchs erhalten, was mir gerade am Anfang viel bedeutet hat.\n\nIm Laufe der Jahre durfte ich an Projekten mitwirken, die bei den International EMMY Awards, den Student Academy Awards\u00ae, den YUGO BAFTA Student Awards und in Cannes anerkannt wurden, und ich habe als Freelancer f\u00fcr Studios wie Bleeding Fingers Music, 2WEI und Invisible Arts gearbeitet.\n\nIch glaube, dass Musik gleichzeitig einfach und komplex sein kann. F\u00fcr mich ist das Wichtigste, zu verstehen, was RegisseurInnen mit ihren Geschichten aussagen wollen. Das erm\u00f6glicht es mir, einen eigenen Klang zu finden, der diese Vision tr\u00e4gt. Ob ruhiger Dokumentarfilm, Drama oder etwas Experimentelleres \u2013 die Musik soll sich anf\u00fchlen, als geh\u00f6re sie zur Geschichte.',
     gallerySpotDesc1:
       'Die Berliner Filmstudenten Julius und Moritz verbrachten mehr als drei Jahre mit ihrem Animationsfilm BUTTY, in der Hoffnung, damit ihre Karriere zu starten. Ihre Träume zerplatzten, als ein Filmfestival ihre Einreichung ablehnte und Disqualifikation anführte: Der Film sei bereits online und einem US-amerikanischen Filmemacher zugeschrieben gewesen, sodass die Studenten zurückziehen mussten.\n\nWeitere Recherchen ergaben, dass der amerikanische Student Samuel Felinton ihren Film gestohlen, Titel und Credits geändert und Anerkennung auf Festivals und im US-Fernsehen erlangt hatte. Als potenzieller „Walt Disney des 21. Jahrhunderts“ gefeiert, wirft sein betrügerischer Aufstieg die Studenten in einen Kampf um Anerkennung auf und stellt die Frage, ob er seinen gestohlenen Ruhm zu halten bereit ist.',
     gallerySpotDesc2:
@@ -225,7 +225,7 @@ const TRANSLATIONS = {
     catVRGame: 'VR-Spiel',
     catAdCampaign: 'Werbekampagne',
     awardGermanFilmmusicYoungTalent: 'Deutscher Filmmusikpreis - Nachwuchs (2023)',
-    awardGrimme: 'International EMMY® Nominierung',
+    awardGrimme: 'International EMMY® Gewinner',
     awardStudentOscarWinner: 'Student Academy Award® Gewinner (2023)',
     awardStudentOscarNominee: 'Student Academy Award® Nominierung',
     awardFreelanceComposer: 'Freiberuflicher Komponist',
@@ -321,7 +321,7 @@ const TRANSLATIONS = {
     galleryAlt4: 'Catalyst Institute — campus Funkhaus Berlin',
     galleryAlt5: 'Chrisna Lungala — intervenant lors d\'un événement professionnel',
     gallerySpotDesc0:
-      "Je suis compositeur, bas\u00e9 \u00e0 Munich, et j\u2019\u00e9cris de la musique pour des films et d\u2019autres m\u00e9dias visuels. Je suis autodidacte et j\u2019ai re\u00e7u le Prix allemand de la musique de film pour les nouveaux talents, ce qui a beaucoup compt\u00e9 pour moi \u00e0 mes d\u00e9buts.\n\nAu fil des ann\u00e9es, j\u2019ai eu la chance de travailler sur des projets reconnus aux Student Academy Awards\u00ae et \u00e0 Cannes, et j\u2019ai collabor\u00e9 en freelance avec des studios comme Bleeding Fingers Music de Hans Zimmer, 2WEI et Invisible Arts.\n\nJe crois que la musique peut \u00eatre \u00e0 la fois simple et complexe. Pour moi, l\u2019essentiel est de comprendre comment le r\u00e9alisateur voit son histoire. Cela me permet de trouver un son unique qui porte sa vision. Qu\u2019il s\u2019agisse d\u2019un documentaire intimiste, d\u2019un drame ou de quelque chose de plus exp\u00e9rimental, je veux que la musique semble appartenir \u00e0 l\u2019histoire.",
+      "Je suis compositeur, bas\u00e9 \u00e0 Munich, et j\u2019\u00e9cris de la musique pour des films et d\u2019autres m\u00e9dias visuels. Je suis autodidacte et j\u2019ai re\u00e7u le Prix allemand de la musique de film pour les nouveaux talents, ce qui a beaucoup compt\u00e9 pour moi \u00e0 mes d\u00e9buts.\n\nAu fil des ann\u00e9es, j\u2019ai eu la chance de travailler sur des projets reconnus aux International EMMY Awards, aux Student Academy Awards\u00ae, aux YUGO BAFTA Student Awards et \u00e0 Cannes, et j\u2019ai collabor\u00e9 en freelance avec des studios comme Bleeding Fingers Music, 2WEI et Invisible Arts.\n\nJe crois que la musique peut \u00eatre \u00e0 la fois simple et complexe. Pour moi, l\u2019essentiel est de comprendre comment le r\u00e9alisateur voit son histoire. Cela me permet de trouver un son unique qui porte sa vision. Qu\u2019il s\u2019agisse d\u2019un documentaire intimiste, d\u2019un drame ou de quelque chose de plus exp\u00e9rimental, je veux que la musique semble appartenir \u00e0 l\u2019histoire.",
     gallerySpotDesc1:
       'Les étudiants en cinéma berlinois Julius et Moritz ont passé plus de trois ans à créer leur film d\'animation BUTTY, en espérant lancer leur carrière. Leurs rêves se sont brisés lorsqu\'un festival de films a refusé leur candidature, invoquant une disqualification : le film était déjà en ligne et crédité à un cinéaste américain, obligeant les étudiants à se retirer.\n\nDes investigations approfondies ont révélé que l\'étudiant américain Samuel Felinton avait volé leur film, modifié le titre et le générique, et obtenu une reconnaissance dans les festivals et à la télévision américaine. Porté comme un potentiel « Walt Disney du XXIe siècle », son ascension frauduleuse laisse les étudiants se battre pour la reconnaissance et interroge sa volonté de conserver sa gloire volée.',
     gallerySpotDesc2:
@@ -343,7 +343,7 @@ const TRANSLATIONS = {
     catVRGame: 'Jeu VR',
     catAdCampaign: 'Campagne publicitaire',
     awardGermanFilmmusicYoungTalent: 'Lauréat du prix allemand de la musique de film - nouveaux talents (2023)',
-    awardGrimme: 'Nominé aux Prix International EMMY®',
+    awardGrimme: 'Lauréat des Prix International EMMY®',
     awardStudentOscarWinner: 'Lauréat du Student Academy Award® (2023)',
     awardStudentOscarNominee: 'Nominé au Student Academy Award®',
     awardFreelanceComposer: 'Compositeur freelance',
@@ -386,10 +386,10 @@ const TRANSLATIONS = {
     privacyLastUpdatedPrefix: 'Dernière mise à jour : '
   }
 };
-
+ 
 const LANG_STORAGE_KEY = 'chrisna-lang';
 const LANG_ORDER = ['en', 'de', 'fr'];
-
+ 
 function getStoredLang() {
   try {
     let stored = localStorage.getItem(LANG_STORAGE_KEY);
@@ -402,19 +402,19 @@ function getStoredLang() {
     return 'en';
   }
 }
-
+ 
 function setStoredLang(lang) {
   try {
     localStorage.setItem(LANG_STORAGE_KEY, lang);
   } catch (_) {}
 }
-
+ 
 let currentLang = getStoredLang();
-
+ 
 function t(key) {
   return TRANSLATIONS[currentLang]?.[key] ?? TRANSLATIONS.en[key] ?? key;
 }
-
+ 
 /** Privacy page: month + year from current locale (updates when language changes). */
 function formatPrivacyLastUpdatedDate() {
   const el = document.getElementById('privacy-last-updated-date');
@@ -427,7 +427,7 @@ function formatPrivacyLastUpdatedDate() {
   const m = String(now.getMonth() + 1).padStart(2, '0');
   el.setAttribute('datetime', `${y}-${m}`);
 }
-
+ 
 function applyTranslations() {
   document.documentElement.lang = currentLang;
   document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -467,10 +467,10 @@ function applyTranslations() {
   formatPrivacyLastUpdatedDate();
   scheduleSpotlightGapSync();
 }
-
+ 
 document.addEventListener('DOMContentLoaded', () => {
   applyTranslations();
-
+ 
   const heroVideoEl = document.querySelector('.hero-video video');
   const skipHeavyHeroVideo =
     heroVideoEl &&
@@ -494,13 +494,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
-
+ 
   // Throttle via requestAnimationFrame for smooth, efficient scroll handling
   let scrollTicking = false;
-
+ 
   const nav = document.getElementById('nav');
   let lastScroll = 0;
-
+ 
   const handleScroll = () => {
     const currentScroll = window.pageYOffset;
     if (currentScroll > 50) {
@@ -510,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     lastScroll = currentScroll;
   };
-
+ 
   const onScroll = () => {
     if (!scrollTicking) {
       requestAnimationFrame(() => {
@@ -521,9 +521,9 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollTicking = true;
     }
   };
-
+ 
   window.addEventListener('scroll', onScroll, { passive: true });
-
+ 
   // Hero video opacity and slide crossfade based on scroll (cached height for smooth scroll)
   const hero = document.getElementById('hero');
   const heroVideo = document.getElementById('heroVideo');
@@ -534,39 +534,39 @@ document.addEventListener('DOMContentLoaded', () => {
     return heroHeightCache ?? (hero ? hero.offsetHeight : 0);
   };
   window.addEventListener('resize', debounce(() => { heroHeightCache = null; }, 150), { passive: true });
-
+ 
   const updateHeroScroll = () => {
     const scrollY = window.pageYOffset || document.documentElement.scrollTop;
     const heroHeight = getHeroHeight() || window.innerHeight;
-
+ 
     // Video fades out as we scroll through the hero
     const videoOpacity = Math.max(0, 1 - scrollY / heroHeight);
     if (heroVideo) heroVideo.style.opacity = videoOpacity;
-
+ 
     // Slide crossfade: each slide fades in when entering, fades out when next enters
     if (heroSlides.length) {
       const slideCount = heroSlides.length;
       const zoneHeight = heroHeight / slideCount;
       const fadeDistance = zoneHeight * 0.5; // overlap for smooth crossfade
-
+ 
       heroSlides.forEach((slide, i) => {
         // Slide i peaks at scroll position i*zoneHeight (first slide at top)
         const slideCenter = i * zoneHeight;
         const distanceFromCenter = Math.abs(scrollY - slideCenter);
         const opacity = Math.max(0, Math.min(1, 1 - distanceFromCenter / fadeDistance));
-
+ 
         slide.style.opacity = opacity;
         slide.classList.toggle('active', opacity > 0.1);
       });
     }
   };
-
+ 
   updateHeroScroll();
-
+ 
   // Mobile menu: hamburger + overlay (see styles @media max-width: 734px)
   const navToggle = document.querySelector('.nav-toggle');
   const navBackdrop = document.querySelector('[data-nav-backdrop]');
-
+ 
   const closeNavMenu = () => {
     if (!nav?.classList.contains('open')) return;
     nav.classList.remove('open');
@@ -577,7 +577,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.style.overflow = '';
     }
   };
-
+ 
   if (navToggle && nav) {
     navToggle.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -587,16 +587,16 @@ document.addEventListener('DOMContentLoaded', () => {
       navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
       document.body.style.overflow = isOpen ? 'hidden' : '';
     });
-
+ 
     document.querySelectorAll('.nav-menu a').forEach((link) => {
       link.addEventListener('click', () => {
         closeNavMenu();
       });
     });
   }
-
+ 
   navBackdrop?.addEventListener('click', closeNavMenu);
-
+ 
   window.addEventListener(
     'resize',
     debounce(() => {
@@ -604,7 +604,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 150),
     { passive: true }
   );
-
+ 
   // Contact sheet (bottom sheet)
   const contactSheet = document.getElementById('contact-sheet');
   const contactTrigger = document.getElementById('contact-trigger');
@@ -612,7 +612,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const contactSheetBackdrop = contactSheet?.querySelector('.sheet-backdrop');
   const contactGalleryLink = document.getElementById('contact-gallery-link');
   let contactSheetPreviousFocus = null;
-
+ 
   const openContactSheet = () => {
     if (!contactSheet) return;
     contactSheetPreviousFocus = document.activeElement;
@@ -630,7 +630,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#contact`);
     contactSheetClose?.focus();
   };
-
+ 
   const closeContactSheet = () => {
     if (!contactSheet) return;
     contactSheet.classList.remove('open');
@@ -652,30 +652,30 @@ document.addEventListener('DOMContentLoaded', () => {
       contactTrigger?.focus();
     }
   };
-
+ 
   const handleContactOpen = (e) => {
     e.preventDefault();
     openContactSheet();
   };
-
+ 
   contactTrigger?.addEventListener('click', handleContactOpen);
   contactGalleryLink?.addEventListener('click', handleContactOpen);
   document.getElementById('hero-contact-cta')?.addEventListener('click', handleContactOpen);
   document.getElementById('listen-contact-cta')?.addEventListener('click', handleContactOpen);
-
+ 
   contactSheetClose?.addEventListener('click', closeContactSheet);
   contactSheetBackdrop?.addEventListener('click', closeContactSheet);
-
+ 
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (contactSheet?.classList.contains('open')) closeContactSheet();
     else closeNavMenu();
   });
-
+ 
   if (window.location.hash === '#contact') {
     window.setTimeout(() => openContactSheet(), 0);
   }
-
+ 
   // Language toggle (cycles EN → DE → FR)
   const langToggle = document.getElementById('lang-toggle');
   if (langToggle) {
@@ -686,7 +686,7 @@ document.addEventListener('DOMContentLoaded', () => {
       applyTranslations();
     });
   }
-
+ 
   // Scroll-reveal — individual content blocks fade up as they enter the viewport,
   // mirroring the per-item reveal on Apple's macOS marketing page. Hero is intentionally
   // excluded; it should be present at first paint with no animation.
@@ -703,7 +703,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '.footer'
   ];
   const revealTargets = document.querySelectorAll(revealSelectors.join(','));
-
+ 
   if (revealPrefersReduced || !('IntersectionObserver' in window)) {
     // No motion: leave items in their natural state; do not add .reveal at all.
   } else {
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     revealTargets.forEach((el) => revealObserver.observe(el));
   }
-
+ 
   // Accordion (privacy page - Apple Wallet Q&A style)
   document.querySelectorAll('.accordion').forEach((accordion) => {
     accordion.querySelectorAll('.accordion-item').forEach((item) => {
@@ -737,7 +737,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   });
-
+ 
   // Gallery: infinite auto-scroll via GPU translate3d on the track (all viewports). Pointer drag,
   // inertia, and horizontal wheel pan everywhere (touch-friendly on desktop); avoids scrollLeft jank.
   const galleryRows = document.querySelectorAll('.gallery-row');
@@ -783,7 +783,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return h;
   };
   window.addEventListener('resize', debounce(() => rowHalfWidthCache.clear(), 150), { passive: true });
-
+ 
   const getScrollStep = (row) => {
     const track = getTrack(row);
     const item = track?.querySelector('.gallery-item');
@@ -792,7 +792,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const gap = parseFloat(getComputedStyle(track).gap) || 16;
     return itemWidth + gap;
   };
-
+ 
   const galleryContainer = document.querySelector('.gallery-container');
   const setGalleryFocus = (item) => {
     const allItems = galleryContainer?.querySelectorAll('.gallery-item') ?? [];
@@ -804,13 +804,13 @@ document.addEventListener('DOMContentLoaded', () => {
       galleryContainer?.classList.remove('hovering');
     }
   };
-
+ 
   const setupRow = (row) => {
     const track = getTrack(row);
     if (!track) return;
     const items = track.querySelectorAll('.gallery-item');
     if (!items.length) return;
-
+ 
     items.forEach((item) => {
       item.addEventListener('mouseenter', () => setGalleryFocus(item));
       item.addEventListener('mouseleave', (e) => {
@@ -820,12 +820,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     });
-
+ 
     const onOffsetChange = () => updateArrowsForRow(row);
     row._galleryOnOffsetChange = onOffsetChange;
     onOffsetChange();
   };
-
+ 
   const updateArrowsForRow = (row) => {
     const container = row.closest('.gallery-row-container');
     if (!container) return;
@@ -835,7 +835,7 @@ document.addEventListener('DOMContentLoaded', () => {
     prev.disabled = false;
     next.disabled = false;
   };
-
+ 
   const hoveredContainers = new Set();
   galleryRows.forEach((row) => {
     const container = row.closest('.gallery-row-container');
@@ -843,7 +843,7 @@ document.addEventListener('DOMContentLoaded', () => {
       container.addEventListener('mouseenter', () => hoveredContainers.add(container));
       container.addEventListener('mouseleave', () => hoveredContainers.delete(container));
     }
-
+ 
     const track = getTrack(row);
     if (!track) return;
     const items = track.querySelectorAll('.gallery-item');
@@ -857,11 +857,11 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       track.appendChild(clone);
     });
-
+ 
     rowOffsets.set(row, 0);
     setupRow(row);
     updateArrowsForRow(row);
-
+ 
     row.addEventListener(
       'pointerdown',
       (e) => {
@@ -894,7 +894,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { passive: false }
     );
   });
-
+ 
   document.addEventListener(
     'pointermove',
     (e) => {
@@ -931,7 +931,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     { passive: true }
   );
-
+ 
   const tickGalleryInertia = () => {
     galleryInertiaRafId = 0;
     if (galleryInertiaByRow.size === 0) return;
@@ -956,7 +956,7 @@ document.addEventListener('DOMContentLoaded', () => {
       galleryInertiaRafId = requestAnimationFrame(tickGalleryInertia);
     }
   };
-
+ 
   const endGalleryPointer = (e) => {
     const st = galleryPointerDragById.get(e.pointerId);
     galleryTouchPointerIds.delete(e.pointerId);
@@ -974,7 +974,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
   };
-
+ 
   document.addEventListener('pointerup', endGalleryPointer, { passive: true });
   document.addEventListener(
     'pointercancel',
@@ -988,7 +988,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     { passive: true }
   );
-
+ 
   const syncGalleryNativeScrollMode = () => {
     rowHalfWidthCache.clear();
     galleryRows.forEach((row) => {
@@ -1013,19 +1013,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
   syncGalleryNativeScrollMode();
-
+ 
   if (!prefersReducedMotion) {
     const ARROW_PAUSE_MS = 500;
     const EASE_IN_DURATION_MS = 1000;
     let pauseUntil = 0;
     let easeInStart = 0;
-
+ 
     const pauseAutoscroll = () => {
       const now = Date.now();
       pauseUntil = now + ARROW_PAUSE_MS;
       easeInStart = now + ARROW_PAUSE_MS;
     };
-
+ 
     let galleryInView = false;
     /** Wall-clock delta for frame-rate–independent motion (60fps baseline; scales on 120Hz / throttled tabs). */
     let lastAutoscrollFrameTime = null;
@@ -1046,13 +1046,13 @@ document.addEventListener('DOMContentLoaded', () => {
       } else if (easeInStart) {
         easeInStart = 0;
       }
-
+ 
       const dtMs =
         lastAutoscrollFrameTime == null
           ? AUTOSCROLL_TICK_MS
           : Math.min(64, Math.max(0.5, frameNow - lastAutoscrollFrameTime));
       lastAutoscrollFrameTime = frameNow;
-
+ 
       galleryRows.forEach((row, i) => {
         const track = getTrack(row);
         if (!track) return;
@@ -1070,7 +1070,7 @@ document.addEventListener('DOMContentLoaded', () => {
         while (next >= halfWidth) next -= halfWidth;
         setOffset(row, next);
       });
-
+ 
       autoscrollRafId = requestAnimationFrame(autoscroll);
     };
     const startAutoscroll = () => {
@@ -1080,7 +1080,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
     window._startGalleryAutoscroll = startAutoscroll;
-
+ 
     const gallerySection = document.getElementById('gallery');
     if (gallerySection) {
       const galleryIo = new IntersectionObserver(
@@ -1094,11 +1094,11 @@ document.addEventListener('DOMContentLoaded', () => {
       );
       galleryIo.observe(gallerySection);
     }
-
+ 
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden && galleryInView) startAutoscroll();
     });
-
+ 
     window._pauseGalleryAutoscroll = pauseAutoscroll;
     window._scheduleGalleryTouchResume = (delayMs) => {
       const nowWall = Date.now();
@@ -1106,7 +1106,7 @@ document.addEventListener('DOMContentLoaded', () => {
       easeInStart = nowWall + delayMs;
     };
   }
-
+ 
   /** Avoid accidental link navigation after horizontal drag-scroll (carousel + Work spotlight). */
   const installHorizontalGalleryTapGuard = (root) => {
     if (!root) return;
@@ -1141,10 +1141,10 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   };
   galleryRows.forEach((row) => installHorizontalGalleryTapGuard(row));
-
+ 
   const ARROW_ANIMATE_MS = 350;
   const easeOutCubic = (t) => 1 - (1 - t) ** 3;
-
+ 
   const animateToOffset = (row, targetOffset) => {
     const startOffset = getOffset(row);
     const startTime = performance.now();
@@ -1159,7 +1159,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     requestAnimationFrame(animate);
   };
-
+ 
   document.querySelectorAll('.gallery-arrow').forEach((btn) => {
     const rowIndex = btn.getAttribute('data-row');
     const row = document.getElementById('galleryRow' + rowIndex);
@@ -1189,7 +1189,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
   });
-
+ 
   // Work spotlight — horizontal scroll carousel + picker tabs (smooth scroll to slide)
   const appsTablist = document.querySelector('.apps-gallery-tabs');
   const appsScroller = document.getElementById('apps-gallery-scroller');
@@ -1207,7 +1207,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const SPOTLIGHT_GAP_DURATION_MS = 500;
     /** Progress curve (t=0..1) — strong deceleration at end, similar to Apple ease-out. */
     const easeSpotlightGap = (t) => 1 - (1 - t) ** 5;
-
+ 
     /**
      * Natural height of the active paragraph. In-page nodes are stacked in one grid cell
      * and stretch to the tallest slide, so getBoundingClientRect() on the active <p> is wrong.
@@ -1233,7 +1233,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.removeChild(clone);
       return h;
     };
-
+ 
     const stopSpotlightGapRafAnim = () => {
       if (spotlightGapAnimRaf != null) {
         cancelAnimationFrame(spotlightGapAnimRaf);
@@ -1241,7 +1241,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       spotlightGapAnimGeneration++;
     };
-
+ 
     /** Stop RAF animation and pin --spotlight-desc-trail-gap to current computed padding (freeze layout). */
     const snapshotSpotlightGapFromComputed = () => {
       if (!spotlightSection) return;
@@ -1253,7 +1253,7 @@ document.addEventListener('DOMContentLoaded', () => {
         spotlightSection.style.setProperty('--spotlight-desc-trail-gap', `${r}px`);
       }
     };
-
+ 
     /** Animate the CSS variable every frame (WAAPI on padding is unreliable across browsers). */
     const runSpotlightGapRafAnim = (fromPx, toPx) => {
       stopSpotlightGapRafAnim();
@@ -1279,7 +1279,7 @@ document.addEventListener('DOMContentLoaded', () => {
       };
       spotlightGapAnimRaf = requestAnimationFrame(step);
     };
-
+ 
     const syncSpotlightToGalleryGap = () => {
       if (!spotlightSection || !appsDescShell) return;
       const active = appsDescShell.querySelector('.apps-gallery-desc-text.is-active');
@@ -1290,36 +1290,36 @@ document.addEventListener('DOMContentLoaded', () => {
       const t = Math.min(1, textH / H_REF);
       const gap = G_MIN + (G_MAX - G_MIN) * t;
       const newGap = Math.round(gap);
-
+ 
       if (!spotlightGapFirstApplyDone) {
         spotlightGapFirstApplyDone = true;
         lastSpotlightGapPx = newGap;
         spotlightSection.style.setProperty('--spotlight-desc-trail-gap', `${newGap}px`);
         return;
       }
-
+ 
       if (newGap === lastSpotlightGapPx) return;
-
+ 
       if (prefersReducedSpotlightGapMotion) {
         stopSpotlightGapRafAnim();
         lastSpotlightGapPx = newGap;
         spotlightSection.style.setProperty('--spotlight-desc-trail-gap', `${newGap}px`);
         return;
       }
-
+ 
       const pb = parseFloat(getComputedStyle(spotlightSection).paddingBottom);
       const fromPx = Number.isFinite(pb) && pb >= 0 ? pb : lastSpotlightGapPx;
-
+ 
       if (Math.abs(fromPx - newGap) < 0.5) {
         stopSpotlightGapRafAnim();
         lastSpotlightGapPx = newGap;
         spotlightSection.style.setProperty('--spotlight-desc-trail-gap', `${newGap}px`);
         return;
       }
-
+ 
       runSpotlightGapRafAnim(fromPx, newGap);
     };
-
+ 
     scheduleSpotlightGapSync = (opts = {}) => {
       const hold = opts.hold === true;
       if (hold) {
@@ -1358,12 +1358,12 @@ document.addEventListener('DOMContentLoaded', () => {
     let ignoreScrollSync = false;
     let appsGalleryJumpToken = 0;
     let appsGalleryPickerSyncToken = 0;
-
+ 
     /** Ease-out scroll so the carousel coasts into place (not the browser’s short smooth scroll). */
     const APPS_GALLERY_SCROLL_MS = 640;
     const APPS_GALLERY_TAB_SCROLL_MS = 420;
     const easeOutQuint = (t) => 1 - (1 - t) ** 5;
-
+ 
     const animateScrollLeft = (el, targetLeft, durationMs, isCancelled) => {
       const start = el.scrollLeft;
       const delta = targetLeft - start;
@@ -1392,7 +1392,7 @@ document.addEventListener('DOMContentLoaded', () => {
         requestAnimationFrame(step);
       });
     };
-
+ 
     const scrollActiveTabIntoPickerShell = () => {
       const tab = tabs[activeIndex];
       if (!tab || !appsTabsShell) return;
@@ -1405,17 +1405,17 @@ document.addEventListener('DOMContentLoaded', () => {
           const tabW = tabRect.width;
           const vw = shell.clientWidth;
           const maxScroll = Math.max(0, shell.scrollWidth - shell.clientWidth);
-
+ 
           let nextLeft = shell.scrollLeft;
-
+ 
           if (tabW <= vw + 0.5) {
             nextLeft = tabLeft + tabW / 2 - vw / 2;
           } else {
             nextLeft = tabLeft;
           }
-
+ 
           nextLeft = Math.max(0, Math.min(nextLeft, maxScroll));
-
+ 
           const visRight = nextLeft + vw;
           const tabRight = tabLeft + tabW;
           if (tabLeft < nextLeft) {
@@ -1423,15 +1423,15 @@ document.addEventListener('DOMContentLoaded', () => {
           } else if (tabRight > visRight) {
             nextLeft = Math.min(maxScroll, tabRight - vw);
           }
-
+ 
           nextLeft = Math.max(0, Math.min(nextLeft, maxScroll));
-
+ 
           const duration = prefersReducedMotionApps ? 0 : APPS_GALLERY_TAB_SCROLL_MS;
           animateScrollLeft(shell, nextLeft, duration, null);
         });
       });
     };
-
+ 
     const updateTabsAndPanels = (i) => {
       const n = tabs.length;
       activeIndex = ((i % n) + n) % n;
@@ -1452,7 +1452,7 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollActiveTabIntoPickerShell();
       scheduleSpotlightGapSync(spotlightGapFirstApplyDone ? { hold: true } : {});
     };
-
+ 
     const scrollToPanel = (index, onDone) => {
       const panel = panels[index];
       if (!panel) {
@@ -1489,7 +1489,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       });
     };
-
+ 
     const findNearestPanelIndex = () => {
       const r = appsScroller.getBoundingClientRect();
       const cx = r.left + r.width / 2;
@@ -1506,13 +1506,13 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       return best;
     };
-
+ 
     const syncFromScroll = () => {
       if (ignoreScrollSync) return;
       const idx = findNearestPanelIndex();
       if (idx !== activeIndex) updateTabsAndPanels(idx);
     };
-
+ 
     let scrollDebounce;
     appsScroller.addEventListener(
       'scroll',
@@ -1526,7 +1526,7 @@ document.addEventListener('DOMContentLoaded', () => {
       clearTimeout(scrollDebounce);
       syncFromScroll();
     });
-
+ 
     const activateFromPicker = (index) => {
       const syncToken = ++appsGalleryPickerSyncToken;
       ignoreScrollSync = true;
@@ -1538,7 +1538,7 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollToPanel(index, endIgnore);
       window.setTimeout(endIgnore, prefersReducedMotionApps ? 200 : APPS_GALLERY_SCROLL_MS + 120);
     };
-
+ 
     panels.forEach((panel, i) => {
       const caption = panel.querySelector('.apps-gallery-caption');
       caption?.addEventListener('click', (e) => {
@@ -1546,7 +1546,7 @@ document.addEventListener('DOMContentLoaded', () => {
         activateFromPicker(i);
       });
     });
-
+ 
     tabs.forEach((tab, i) => {
       tab.addEventListener('click', () => activateFromPicker(i));
       tab.addEventListener('keydown', (e) => {
@@ -1567,14 +1567,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     });
-
+ 
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
         updateTabsAndPanels(0);
         scrollToPanel(0);
       });
     });
-
+ 
     window.addEventListener(
       'resize',
       debounce(() => {
@@ -1584,7 +1584,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { passive: true }
     );
   }
-
+ 
   const aboutNav = document.getElementById('about-nav');
   const prefersReducedAboutNav = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   aboutNav?.addEventListener('click', (e) => {
@@ -1600,19 +1600,19 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('apps-gallery-tab-0')?.click();
     }, delay);
   });
-
+ 
   if (window.location.hash === '#work-spotlight') {
     window.setTimeout(() => {
       document.getElementById('apps-gallery-tab-0')?.click();
     }, 0);
   }
-
+ 
   // Demo tracks - progress bar with time display
   const demoTracks = document.querySelectorAll('.demo-track');
   let activeDemoTrack = null;
-
+ 
   const FADE_MS = 120;
-
+ 
   const fadeOut = (audio, onComplete) => {
     const startVol = audio.volume;
     const start = performance.now();
@@ -1628,7 +1628,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     requestAnimationFrame(step);
   };
-
+ 
   const fadeIn = (audio, onComplete) => {
     audio.volume = 0;
     const start = performance.now();
@@ -1644,46 +1644,46 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     requestAnimationFrame(step);
   };
-
+ 
   const formatTime = (seconds) => {
     if (!isFinite(seconds) || seconds < 0) return '0:00';
     const m = Math.floor(seconds / 60);
     const s = Math.floor(seconds % 60);
     return `${m}:${s.toString().padStart(2, '0')}`;
   };
-
+ 
   const updateProgress = (track, audio) => {
     const currentEl = track.querySelector('.demo-time-current');
     const totalEl = track.querySelector('.demo-time-total');
     const fillEl = track.querySelector('.demo-progress-fill');
     const barEl = track.querySelector('.demo-progress-bar');
-
+ 
     if (!currentEl || !totalEl || !fillEl || !barEl) return;
-
+ 
     const current = audio.currentTime;
     const duration = audio.duration;
-
+ 
     currentEl.textContent = formatTime(current);
     totalEl.textContent = formatTime(duration);
-
+ 
     const pct = duration > 0 ? (current / duration) * 100 : 0;
     fillEl.style.width = `${pct}%`;
     barEl.setAttribute('aria-valuenow', Math.round(pct));
   };
-
+ 
   const runDemoTracksSetup = () => {
   demoTracks.forEach((track) => {
     const src = track.getAttribute('data-src');
     const playBtn = track.querySelector('.demo-play');
     const progressBar = track.querySelector('.demo-progress-bar');
-
+ 
     if (!src || !playBtn || !progressBar) return;
-
+ 
     const audio = new Audio();
     audio.preload = 'none';
     track._audio = audio;
     track._audioSrc = src;
-
+ 
     playBtn.addEventListener('click', () => {
       if (activeDemoTrack && activeDemoTrack !== track) {
         const otherAudio = activeDemoTrack._audio;
@@ -1696,7 +1696,7 @@ document.addEventListener('DOMContentLoaded', () => {
         activeDemoTrack.classList.remove('playing');
         activeDemoTrack.querySelector('.demo-play')?.setAttribute('aria-label', 'Play');
       }
-
+ 
       if (track.classList.contains('playing')) {
         fadeOut(audio, () => {
           audio.pause();
@@ -1723,7 +1723,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
     });
-
+ 
     let progressRAF = false;
     const scheduleProgress = () => {
       if (progressRAF) return;
@@ -1746,7 +1746,7 @@ document.addEventListener('DOMContentLoaded', () => {
       track.classList.remove('playing');
       playBtn.setAttribute('aria-label', 'Play');
     });
-
+ 
     let pendingSeek = null;
     const applyPendingSeek = () => {
       if (pendingSeek != null && audio.seekable && audio.seekable.length > 0) {
@@ -1761,7 +1761,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const onSeekable = () => { applyPendingSeek(); };
     audio.addEventListener('progress', onSeekable);
     audio.addEventListener('canplaythrough', onSeekable);
-
+ 
     progressBar.addEventListener('click', (e) => {
       e.stopPropagation();
       if (!audio.src) audio.src = track._audioSrc;
@@ -1778,7 +1778,7 @@ document.addEventListener('DOMContentLoaded', () => {
         pendingSeek = targetTime;
       }
     });
-
+ 
     progressBar.addEventListener('keydown', (e) => {
       if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' && e.key !== 'Home' && e.key !== 'End') return;
       e.preventDefault();
@@ -1789,7 +1789,7 @@ document.addEventListener('DOMContentLoaded', () => {
       audio.currentTime = next;
       updateProgress(track, audio);
     });
-
+ 
     updateProgress(track, audio);
   });
   };
@@ -1798,5 +1798,6 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     setTimeout(runDemoTracksSetup, 0);
   }
-
+ 
 });
+ 
